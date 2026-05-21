@@ -1,0 +1,7 @@
+.next/cache
+node_modules
+npm-debug.log
+next-dev.log
+next-dev.err.log
+Dockerfile
+.env*

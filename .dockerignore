@@ -1,0 +1,16 @@
+.git
+node_modules
+**/node_modules
+**/.next/cache
+**/dist
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+**/.venv
+**/venv
+ai-services/static/audio
+apps/frontend/next-dev.log
+apps/frontend/next-dev.err.log
+.env
+.env.local
+*.log

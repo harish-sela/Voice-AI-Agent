@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+build/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files with real secrets
+.env
+.env.*
+backend/.env
+frontend/.env
+ai-services/.env
+
+# Keep safe example env files tracked
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+!ai-services/.env.example
+
+# Python
+**/venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.pytest-tmp/
+.pytest-local-tmp/
+.pytest-run-tmp/
+.pytest-runs/
+
+# OS and editor files
+**/.DS_Store
+Thumbs.db
+.vscode/
+.idea/

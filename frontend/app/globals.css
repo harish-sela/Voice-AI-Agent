@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.recording-badge {
+  align-items: center;
+  background: #fef2f2;
+  border-radius: 9999px;
+  color: #b91c1c;
+  display: inline-flex;
+  font-size: 0.75rem;
+  font-weight: 700;
+  gap: 0.4rem;
+  padding: 0.25rem 0.65rem;
+}
+
+.recording-badge::before {
+  animation: recording-pulse 1s ease-in-out infinite;
+  background: #dc2626;
+  border-radius: 9999px;
+  content: "";
+  height: 0.45rem;
+  width: 0.45rem;
+}
+
+@keyframes recording-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.45;
+    transform: scale(1.7);
+  }
+}

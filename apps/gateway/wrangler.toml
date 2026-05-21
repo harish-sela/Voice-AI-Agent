@@ -1,0 +1,17 @@
+name = "voice-ai-api-gateway"
+main = "src/index.ts"
+compatibility_date = "2024-06-01"
+
+[vars]
+FRONTEND_ORIGIN = "https://frontend.example.com"
+BACKEND_API_ORIGIN = "https://backend.example.com"
+AI_API_ORIGIN = "https://ai-services.example.com"
+ALLOWED_ORIGINS = "http://localhost:3000,https://frontend.example.com"
+RATE_LIMIT_REQUESTS = "120"
+RATE_LIMIT_WINDOW_SECONDS = "60"
+CACHE_TTL_SECONDS = "60"
+
+# Production example:
+# routes = [
+#   { pattern = "voice.example.com/*", zone_name = "example.com" }
+# ]
